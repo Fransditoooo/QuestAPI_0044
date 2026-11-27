@@ -41,3 +41,11 @@ class DefaultContainerApp : ContainerApp {
         JaringanRepositoryDataSiswa(retrofitService)
     }
 }
+
+class AplikasiSiswa : Application() {
+    lateinit var container : ContainerApp
+    override fun onCreate() {
+        super.onCreate()
+        this.container = DefaultContainerApp()
+    }
+}
